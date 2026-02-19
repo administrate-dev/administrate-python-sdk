@@ -2,7 +2,7 @@
 
 The official Python SDK for the [Administrate.dev](https://administrate.dev) REST API.
 
-[Administrate.dev](https://administrate.dev) is a monitoring and management platform for AI agencies running n8n and AI automation workflows across multiple clients. It provides a single dashboard to track every workflow, every client, every failure, and all LLM costs, so you can catch problems before clients do and prove the value of your automations.
+[Administrate.dev](https://administrate.dev) is AI Agency Management software. It is a monitoring and management platform for AI agencies running n8n and AI automation workflows across multiple clients. It provides a single dashboard to track every workflow, every client, every failure, and all LLM costs, so you can catch problems before clients do and prove the value of your automations.
 
 **Key platform features:**
 
@@ -66,7 +66,7 @@ from administrate import Administrate
 
 client = Administrate(
     api_key="sk_live_...",        # Required. Must start with "sk_live_"
-    base_url="https://...",       # Default: "https://app.administrate.dev"
+    base_url="https://...",       # Default: "https://administrate.dev"
     timeout=30.0,                 # Request timeout in seconds. Default: 30
     max_retries=3,                # Retry attempts for failed requests. Default: 3
 )

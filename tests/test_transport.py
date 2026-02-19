@@ -7,7 +7,7 @@ import respx
 from administrate._exceptions import InternalServerError, TimeoutError
 from administrate._transport import AsyncTransport, Transport
 
-BASE_URL = "https://app.administrate.dev/api/v1"
+BASE_URL = "https://administrate.dev/api/v1"
 API_KEY = "sk_live_test123"
 
 

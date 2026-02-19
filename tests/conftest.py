@@ -5,7 +5,7 @@ import respx
 
 from administrate import Administrate, AsyncAdministrate
 
-BASE_URL = "https://app.administrate.dev/api/v1"
+BASE_URL = "https://administrate.dev/api/v1"
 TEST_API_KEY = "sk_live_test_key_12345"
 
 
